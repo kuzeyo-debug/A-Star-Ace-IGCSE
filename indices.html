@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indices & Surds | AStarAce IGCSE</title>
+  <!-- Paste your Google Font <link> from index.html right here -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <p style="margin-bottom: 20px;">
+      <a href="index.html" class="btn btn-outline">← Back to All Topics</a>
+    </p>
+
+    <header style="padding: 10px 0 30px; text-align: left;">
+      <div class="badge">📐 IGCSE Maths • Topic 1</div>
+      <h1>Indices & <span>Surds</span></h1>
+      <p class="subtitle" style="margin: 0;">Master every exponent law and rationalising trick so you never drop easy algebra marks on Paper 2 or Paper 4.</p>
+    </header>
+
+    <!-- Section 1: Laws of Indices -->
+    <div class="card" style="margin-bottom: 20px;">
+      <span class="tag">CHEAT SHEET</span>
+      <h3>1. The 6 Laws of Indices</h3>
+      <ul style="margin-left: 20px; margin-top: 12px; line-height: 2.1; color: var(--text);">
+        <li><strong>Multiplication:</strong> a<sup>m</sup> × a<sup>n</sup> = a<sup>m+n</sup> &nbsp;<span style="color: var(--muted);">(e.g., x<sup>3</sup> × x<sup>4</sup> = x<sup>7</sup>)</span></li>
+        <li><strong>Division:</strong> a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m−n</sup> &nbsp;<span style="color: var(--muted);">(e.g., y<sup>8</sup> ÷ y<sup>2</sup> = y<sup>6</sup>)</span></li>
+        <li><strong>Power of a Power:</strong> (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup> &nbsp;<span style="color: var(--muted);">(e.g., (2x<sup>3</sup>)<sup>2</sup> = 4x<sup>6</sup>)</span></li>
+        <li><strong>Zero Power:</strong> a<sup>0</sup> = 1 &nbsp;<span style="color: var(--muted);">(Anything to the power of 0 is always 1)</span></li>
+        <li><strong>Negative Power:</strong> a<sup>−n</sup> = 1 / a<sup>n</sup> &nbsp;<span style="color: var(--muted);">(Flip the fraction and make the power positive)</span></li>
+        <li><strong>Fractional Power:</strong> a<sup>m/n</sup> = (<sup>n</sup>√a)<sup>m</sup> &nbsp;<span style="color: var(--muted);"></span></li>
+      </ul>
+    </div>
+
+
+    <div class="card" style="margin-bottom: 20px;">
+      <span class="tag">KEY TRICKS</span>
+      <h3>2. Simplifying & Rationalising Surds</h3>
+      <ul style="margin-left: 20px; margin-top: 12px; line-height: 2.1; color: var(--text);">
+        <li><strong>Splitting Surds:</strong> √(ab) = √a × √b &nbsp;<span style="color: var(--muted);">(Find the biggest square number factor: √72 = √36 × √2 = 6√2)</span></li>
+        <li><strong>Single-Term Denominator:</strong> Multiply top & bottom by √a &nbsp;<span style="color: var(--muted);">(e.g., 6 / √3 → 6√3 / 3 = 2√3)</span></li>
+        <li><strong>Two-Term Denominator:</strong> Multiply top & bottom by the conjugate (flip the middle sign!) &nbsp;<span style="color: var(--muted);">(e.g., for 1 / (3 + √2), multiply by (3 − √2))</span></li>
+      </ul>
+    </div>
+
+
+    <h2 class="section-title">✍️ Exam-Style Practice (Test Yourself)</h2>
+
+
+    <div class="card" style="margin-bottom: 16px;">
+      <span class="tag">QUESTION 1</span>
+      <h3>Fractional & Negative Indices</h3>
+      <p style="font-size: 1.05rem; color: var(--text); font-weight: 600;">
+        Evaluate (27 / 8)<sup>−2/3</sup> without a calculator.
+      </p>
+      <button onclick="toggleSolution('sol1')" class="btn btn-primary" style="border: none; cursor: pointer;">
+        👀 Show / Hide Solution
+      </button>
+      <div id="sol1" style="display: none; margin-top: 16px; padding: 16px; background: var(--bg); border-radius: 10px; border: 1px solid var(--border);">
+        <p><strong>Step 1 (Negative power = flip it):</strong> (8 / 27)<sup>2/3</sup></p>
+        <p style="margin-top: 6px;"><strong>Step 2 (Bottom number = cube root):</strong> (∛8 / ∛27)<sup>2</sup> = (2 / 3)<sup>2</sup></p>
+        <p style="margin-top: 6px;"><strong>Step 3 (Top number = square it):</strong> <strong>4 / 9</strong></p>
+      </div>
+    </div>
+
+
+    <div class="card" style="margin-bottom: 16px;">
+      <span class="tag">QUESTION 2</span>
+      <h3>Rationalising the Denominator</h3>
+      <p style="font-size: 1.05rem; color: var(--text); font-weight: 600;">
+        Write (10 + √5) / (3 − √5) in the form a + b√5, where a and b are integers.
+      </p>
+      <button onclick="toggleSolution('sol2')" class="btn btn-primary" style="border: none; cursor: pointer;">
+        👀 Show / Hide Solution
+      </button>
+      <div id="sol2" style="display: none; margin-top: 16px; padding: 16px; background: var(--bg); border-radius: 10px; border: 1px solid var(--border);">
+        <p><strong>Step 1 (Multiply top & bottom by conjugate 3 + √5):</strong></p>
+        <p style="margin-top: 6px;"><strong>Numerator:</strong> (10 + √5)(3 + √5) = 30 + 10√5 + 3√5 + 5 = 35 + 13√5</p>
+        <p style="margin-top: 6px;"><strong>Denominator:</strong> (3 − √5)(3 + √5) = 9 − 5 = 4</p>
+        <p style="margin-top: 6px;"><strong>Final Answer:</strong> <strong>(35 + 13√5) / 4</strong> &nbsp;(or 8.75 + 3.25√5)</p>
+      </div>
+    </div>
+
+    <footer>
+      <p>Want a specific past-paper question solved? DM me on<a href="https://instagram.com" target="_blank">Instagram</a></p>
+      <p>
+        <a href="tiktok.com" target="_blank">TikTok</a> •
+        <a href="instagram.com" target="_blank">Instagram</a> •
+        <a href="youtube.com" target="_blank">YouTube</a>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleSolution(id) {
+      const box = document.getElementById(id);
+      if (box.style.display === "none") {
+        box.style.display = "block";
+      } else {
+        box.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
