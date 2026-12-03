@@ -11,35 +11,170 @@
     <header>
       <div class="badge">🏆 49/50 Math Checkpoint | 98% Gr. 9 Maths | Class of 2030 | A* Students | 100% English Checkpoint</div>
       <h1>AStarAce <span>IGCSE</span></h1>
-      <p class="subtitle">Free, legit IGCSE Maths revision notes, cheat sheets, and video walkthroughs made by a student, for students.</p>
-      <p class="subtitle">Live on tiktok Saturdays 13:00-13:45</p>
-      <p class="subtitle">Live on Instagram Sundays 13:00-13:45</p>
+      <p class="subtitle">Free, legit IGCSE revision notes, cheat sheets, and video walkthroughs made by students, for students.</p>
+      <p class="subtitle">Live on TikTok Saturdays 13:00–13:45</p>
+      <p class="subtitle">Live on Instagram Sundays 13:00–13:45</p>
       <div class="btn-group">
         <a href="https://instagram.com/a.star.ace.igcse" target="_blank" class="btn btn-primary">📩 Request a Topic on IG</a>
         <a href="https://youtube.com/@astaraceigcse?si=4c23-GYNiofXZmmO" target="_blank" class="btn btn-outline">▶ Watch Revision on YouTube</a>
       </div>
     </header>
 
-    <h2 class="section-title">📐 IGCSE Maths Revision Topics</h2>
-    <div class="grid">
-      <div class="card">
-        <span class="tag">COMING SOON</span>
-        <h3>Algebra & Quadratics</h3>
-        <p>Factorising, completing the square, and quadratic formula shortcuts.</p>
-      </div>
-      <div class="card">
-        <span class="tag">COMING SOON</span>
-        <h3>Geometry & Trigonometry</h3>
-        <p>SOHCAHTOA, sine/cosine rules, and circle theorems made visual.</p>
-      </div>
-          <a href="indices.html" style="text-decoration: none; color: inherit;">
-      <div class="card">
-        <span class="tag">LIVE LESSON</span>
-        <h3>Indices & Surds</h3>
-        <p>All exponent laws and rationalising denominators step-by-step.</p>
-      </div>
-</a>
+    <!-- Subject Dropdown Bar -->
+    <div class="subject-bar">
+      <h2 class="section-title" id="subject-heading" style="margin: 0;">📐 IGCSE Extended Maths (0580 / 0980)</h2>
+      <select id="subject-dropdown" class="subject-select" onchange="switchSubject()">
+        <option value="maths">📐 Maths (0580)</option>
+        <option value="physics">⚡ Physics (0625)</option>
+        <option value="biology">🧬 Biology (0610)</option>
+        <option value="chemistry">🧪 Chemistry (0620)</option>
+      </select>
+    </div>
 
+    <!-- 1. MATHS GRID (Visible by default) -->
+    <div class="grid subject-grid" id="grid-maths">
+      <a href="indices.html" style="text-decoration: none; color: inherit;">
+        <div class="card">
+          <span class="tag">LIVE LESSON</span>
+          <h3>Indices & Surds</h3>
+          <p>All exponent laws and rationalising denominators step-by-step.</p>
+        </div>
+      </a>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Number (Extended)</h3>
+        <p>Standard form, upper & lower bounds, reverse percentages, and exponential growth.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Algebra & Graphs</h3>
+        <p>Quadratics, algebraic fractions, functions, sequences, and differentiation.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Coordinate Geometry</h3>
+        <p>Gradients, midpoints, line lengths, and parallel & perpendicular lines.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Geometry</h3>
+        <p>Bearings, polygon angles, area/volume similarity, and circle theorems.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Mensuration</h3>
+        <p>Arc lengths, sectors, cones, spheres, pyramids, and compound 3D shapes.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Trigonometry</h3>
+        <p>SOHCAHTOA, sine & cosine rules, exact values, 3D trig, and trig graphs.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Transformations & Vectors</h3>
+        <p>Enlargements, rotations, vector magnitude, and vector geometry proofs.</p>
+      </div>
+
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Probability & Statistics</h3>
+        <p>Tree diagrams, conditional probability, histograms, and cumulative frequency.</p>
+      </div>
+    </div>
+
+    <!-- 2. PHYSICS GRID (Hidden until selected) -->
+    <div class="grid subject-grid" id="grid-physics" style="display: none;">
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Motion, Forces & Energy</h3>
+        <p>Speed-time graphs, F = ma, momentum, moments, work, power, and pressure.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Thermal Physics</h3>
+        <p>Kinetic particle model, thermal expansion, specific heat capacity, and heat transfer.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Waves</h3>
+        <p>Reflection, refraction, refractive index, lenses, electromagnetic spectrum, and sound.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Electricity & Magnetism</h3>
+        <p>Circuits, V = IR, electrical power, electromagnetism, motors, and transformers.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Nuclear & Space Physics</h3>
+        <p>Radioactivity, half-life, fission/fusion, Solar System, stars, and redshift.</p>
+      </div>
+    </div>
+
+    <!-- 3. BIOLOGY GRID (Hidden until selected) -->
+    <div class="grid subject-grid" id="grid-biology" style="display: none;">
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Cells & Movement</h3>
+        <p>Cell structure, magnification, diffusion, osmosis, active transport, and enzymes.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Plant & Human Nutrition</h3>
+        <p>Photosynthesis, leaf structure, balanced diet, digestion, and transport systems.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Respiration, Coordination & Homeostasis</h3>
+        <p>Gas exchange, aerobic/anaerobic respiration, nervous system, hormones, and kidneys.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Reproduction & Inheritance</h3>
+        <p>Mitosis, meiosis, DNA, Punnett squares, natural selection, and genetic modification.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Ecology & Human Impact</h3>
+        <p>Food chains, carbon & nitrogen cycles, populations, and conservation.</p>
+      </div>
+    </div>
+
+    <!-- 4. CHEMISTRY GRID (Hidden until selected) -->
+    <div class="grid subject-grid" id="grid-chemistry" style="display: none;">
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Atoms, Bonding & Stoichiometry</h3>
+        <p>States of matter, atomic structure, ionic/covalent bonding, and mole calculations.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Electrochemistry & Energetics</h3>
+        <p>Electrolysis, hydrogen fuel cells, exothermic & endothermic reactions.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Chemical Reactions & Acids</h3>
+        <p>Rates of reaction, reversible reactions, redox, acids, bases, and salt preparation.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Periodic Table & Metals</h3>
+        <p>Group I, Group VII, transition metals, reactivity series, and extraction of metals.</p>
+      </div>
+      <div class="card">
+        <span class="tag">COMING SOON</span>
+        <h3>Organic Chemistry & Analysis</h3>
+        <p>Alkanes, alkenes, alcohols, carboxylic acids, polymers, and ion tests.</p>
+      </div>
     </div>
 
     <footer>
@@ -47,9 +182,30 @@
       <p>
         <a href="https://www.tiktok.com/@a.star.ace.igcse?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a> •
         <a href="https://www.instagram.com/a.star.ace.igcse" target="_blank">Instagram</a> •
-        <a href="https://youtube.com/@astaraceigcse?si=4c23-GYNiofXZmmO">YouTube</a>
+        <a href="https://youtube.com/@astaraceigcse?si=4c23-GYNiofXZmmO" target="_blank">YouTube</a>
       </p>
     </footer>
   </div>
+
+  <script>
+    function switchSubject() {
+      const selected = document.getElementById("subject-dropdown").value;
+      const heading = document.getElementById("subject-heading");
+
+      document.querySelectorAll(".subject-grid").forEach(grid => {
+        grid.style.display = "none";
+      });
+
+      document.getElementById("grid-" + selected).style.display = "grid";
+
+      const titles = {
+        maths: "📐 IGCSE Extended Maths (0580 / 0980)",
+        physics: "⚡ IGCSE Physics (0625 / 0972)",
+        biology: "🧬 IGCSE Biology (0610 / 0970)",
+        chemistry: "🧪 IGCSE Chemistry (0620 / 0971)"
+      };
+      heading.textContent = titles[selected];
+    }
+  </script>
 </body>
 </html>
